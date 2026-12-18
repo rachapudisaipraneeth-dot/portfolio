@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Sai Praneeth Rachapudi, Java Developer and B.Tech AI & Data Science student.">
+<title>Sai Praneeth Rachapudi | Developer Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223b;--text:#eef3ff;--muted:#a9b5ce;--accent:#69d5ff;--accent2:#9b8cff;--line:#263452}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1020eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
+nav ul{display:flex;gap:24px;list-style:none;padding:0;margin:0}nav a{font-size:.92rem;color:var(--muted)}nav a:hover{color:var(--accent)}
+.hero{padding:105px 0 85px;display:grid;grid-template-columns:1.4fr .8fr;gap:55px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.08;margin:16px 0}h1 span{color:var(--accent)}
+.hero p,.lead{color:var(--muted);font-size:1.08rem;max-width:650px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 19px;border-radius:10px;font-weight:700;border:1px solid var(--accent);display:inline-block}.primary{background:var(--accent);color:#07111e}.secondary{color:var(--text);border-color:var(--line)}
+.profile-card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:30px;text-align:center;box-shadow:0 20px 60px #0005}
+.avatar{width:112px;height:112px;border-radius:50%;margin:0 auto 18px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#07111e;font-size:2.5rem;font-weight:900}
+.profile-card h2{margin:5px 0}.profile-card p{color:var(--muted);margin:0}.mini{display:flex;justify-content:space-around;border-top:1px solid var(--line);margin-top:22px;padding-top:18px}.mini strong{display:block;color:var(--accent);font-size:1.2rem}
+section{padding:72px 0;border-top:1px solid #1b2740}.section-tag{color:var(--accent);font-size:.78rem;letter-spacing:2px;font-weight:800;text-transform:uppercase}h2.section-title{font-size:2rem;margin:5px 0 28px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:var(--panel2);border-radius:12px;padding:14px}.fact small{display:block;color:var(--muted)}.fact strong{font-size:.95rem}
+.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-groups h3,.card h3{margin:0 0 12px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:.86rem;color:#dce8ff;background:#202d49;border:1px solid #304365;padding:6px 10px;border-radius:999px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{display:flex;flex-direction:column}.card p{color:var(--muted);margin:0 0 16px}.tech{margin-top:auto;color:var(--accent);font-size:.86rem}
+.timeline{display:grid;gap:16px}.timeline .card{border-left:3px solid var(--accent)}.sub{color:var(--accent);font-size:.9rem;font-weight:700}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cert{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px 18px}
+.contact-box{background:linear-gradient(135deg,#172844,#1b1d3b);border:1px solid #34446a;border-radius:20px;padding:32px;display:flex;justify-content:space-between;gap:25px;align-items:center}.contact-box p{color:var(--muted);margin-bottom:0}
+footer{padding:28px 0;color:var(--muted);font-size:.88rem;text-align:center}
+@media(max-width:800px){nav ul{gap:12px;flex-wrap:wrap;justify-content:flex-end}nav ul a{font-size:.8rem}.hero,.about-grid{grid-template-columns:1fr}.hero{padding-top:70px}.profile-card{max-width:400px}.skill-groups{grid-template-columns:1fr 1fr}.contact-box{display:block}}
+@media(max-width:560px){nav{height:auto;padding:15px 0;align-items:flex-start;gap:12px;flex-direction:column}nav ul{justify-content:flex-start}.skill-groups,.cards,.cert-grid,.facts{grid-template-columns:1fr}section{padding:55px 0}.contact-box .btn{margin-top:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">SAI PRANEETH<span>.</span></a>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><div class="eyebrow">Welcome to my portfolio</div>
+<h1>Hi, I'm <span>Sai Praneeth</span></h1>
+<h2>Java Developer · AI & Data Science Student</h2>
+<p>I'm a B.Tech student passionate about building useful applications and exploring software development. I have foundational knowledge of Core Java, OOP, SQL, web technologies and Spring Framework, along with an interest in cybersecurity and machine learning.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore My Work</a><a class="btn secondary" href="#contact">Get In Touch</a><a class="btn secondary" href="https://github.com/rachapudisaipraneeth-dot" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/sai-praneeth-rachapudi-877797342/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+<div class="profile-card"><div class="avatar">SP</div><h2>Sai Praneeth Rachapudi</h2><p>B.Tech · Artificial Intelligence & Data Science</p><div class="mini"><div><strong>2027</strong><small>Graduation</small></div><div><strong>8.35</strong><small>CGPA</small></div></div></div>
+</div>
+<section id="about"><div class="wrap"><div class="section-tag">A little about me</div><h2 class="section-title">About Me</h2><div class="about-grid">
+<div class="panel"><p>I am pursuing a B.Tech in Artificial Intelligence and Data Science at PACE Institute of Technology & Sciences, with expected graduation in 2027. I am seeking an entry-level Java Developer opportunity where I can apply my programming fundamentals, problem-solving ability and willingness to learn. I enjoy working on practical projects and continuously improving my technical skills.</p></div>
+<div class="facts"><div class="fact"><small>Education</small><strong>B.Tech – AI & DS</strong></div><div class="fact"><small>College</small><strong>PACE Institute of Technology & Sciences</strong></div><div class="fact"><small>CGPA</small><strong>8.35</strong></div><div class="fact"><small>Location</small><strong>Ongole, Andhra Pradesh</strong></div></div>
+</div></div></section>
+<section id="skills"><div class="wrap"><div class="section-tag">What I work with</div><h2 class="section-title">Technical Skills</h2><div class="skill-groups">
+<div class="card"><h3>Programming & Databases</h3><div class="chips"><span class="chip">Core Java</span><span class="chip">OOP</span><span class="chip">Python</span><span class="chip">C</span><span class="chip">SQL</span><span class="chip">MySQL</span><span class="chip">DBMS</span></div></div>
+<div class="card"><h3>Web & Frameworks</h3><div class="chips"><span class="chip">Spring (Basics)</span><span class="chip">Flask</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span></div></div>
+<div class="card"><h3>Cybersecurity & Networking</h3><div class="chips"><span class="chip">CIA Triad</span><span class="chip">TCP/IP</span><span class="chip">OSI Model</span><span class="chip">Nmap</span><span class="chip">Wireshark</span><span class="chip">Kali Linux</span><span class="chip">SSL/TLS</span><span class="chip">SHA-256</span></div></div>
+<div class="card"><h3>Tools & Platforms</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Jupyter Notebook</span><span class="chip">Linux</span><span class="chip">Windows</span></div></div>
+<div class="card"><h3>Machine Learning</h3><div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">Model Training</span><span class="chip">Model Evaluation</span></div></div>
+<div class="card"><h3>Professional Skills</h3><div class="chips"><span class="chip">Problem-Solving</span><span class="chip">Analytical Thinking</span><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Quick Learner</span></div></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-tag">Things I've worked on</div><h2 class="section-title">Featured Projects</h2><div class="cards">
+<article class="card"><h3>AI-Powered Smart Farming Assistant</h3><p>A web application with Crop Recommendation, Plant Disease Detection, Weather Forecast and AI Chatbot modules. Worked on the Flask backend and frontend as part of a team project.</p><div class="tech">Python · Flask · HTML · CSS · JavaScript · Bootstrap</div></article>
+<article class="card"><h3>Password Strength Checker & Secure Password Generator</h3><p>A Python application designed to evaluate password strength and generate secure passwords using Python's secrets module, with SHA-256 hashing concepts.</p><div class="tech">Python · Secrets Module · SHA-256</div></article>
+<article class="card"><h3>AI Resume Analyzer & Job Recommendation System</h3><p>A system that parses resumes, extracts skills and recommends job roles using NLP and rule-based matching. Includes text cleaning, similarity scoring and ranking logic.</p><div class="tech">Python · Pandas · NLP</div></article>
+</div></div></section>
+<section id="experience"><div class="wrap"><div class="section-tag">Learning through practice</div><h2 class="section-title">Internship & Virtual Experience</h2><div class="timeline">
+<div class="card"><div class="sub">Virtual Internship · Forage</div><h3>Cybersecurity Job Simulation</h3><p>Completed practical cybersecurity tasks, analysed security scenarios, identified potential risks and developed awareness of incident handling and risk mitigation.</p></div>
+<div class="card"><div class="sub">Training · CodeTantra</div><h3>Machine Learning using Python</h3><p>Completed hands-on training in machine learning concepts and algorithms. Built, trained and evaluated sample models using Python libraries.</p><div class="tech">Python · Pandas · NumPy · Scikit-learn</div></div>
+</div></div></section>
+<section id="certifications"><div class="wrap"><div class="section-tag">Learning & development</div><h2 class="section-title">Certifications</h2><div class="cert-grid">
+<div class="cert">Introduction to Cybersecurity — Cisco</div><div class="cert">Cyber Security Fundamentals — Simplilearn</div><div class="cert">Cybersecurity Job Simulation — Forage</div><div class="cert">Python — OneRoadmap</div><div class="cert">Data Analysis using Tableau — Deloitte Forage Virtual Program</div><div class="cert">SAP ABAP Backend Developer Certification</div><div class="cert">Data Science — Scaler</div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact-box"><div><div class="section-tag">Let's connect</div><h2 class="section-title" style="margin-bottom:5px">Have an opportunity or idea?</h2><p>Feel free to reach out. I'm open to connecting and discussing entry-level opportunities.</p><p><strong>Email:</strong> 23kq1a5458aids@gmail.com<br><strong>Phone:</strong> +91 63090 88622<br><strong>Location:</strong> Ongole, Andhra Pradesh, India<br><strong>GitHub:</strong> <a href="https://github.com/rachapudisaipraneeth-dot" target="_blank" rel="noopener noreferrer">github.com/rachapudisaipraneeth-dot</a><br><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sai-praneeth-rachapudi-877797342/" target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a></p></div><a class="btn primary" href="mailto:23kq1a5458aids@gmail.com">Email Me</a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Sai Praneeth Rachapudi · Built with HTML & CSS</div></footer>
+</body></html>
